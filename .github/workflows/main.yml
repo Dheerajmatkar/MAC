@@ -1,0 +1,11 @@
+name: macOS Test
+on: [workflow_dispatch]
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - name: Show system info
+        run: |
+          sw_vers
+          system_profiler SPSoftwareDataType
+          echo "You have a free macOS cloud for 1 hour!"
